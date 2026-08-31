@@ -1,0 +1,35 @@
+{
+  "task": "coating_damage",
+  "source": "rgb_raw.png",
+  "timestamp": "2026-08-24T18:12:52",
+  "params": {
+    "area_method": "DEPTH_CENTER"
+  },
+  "result": {
+    "unit": "cm^2",
+    "n_regions": 5,
+    "regions": [
+      {
+        "region_id": 1,
+        "area_cm2": 194.866941
+      },
+      {
+        "region_id": 2,
+        "area_cm2": 21.685197
+      },
+      {
+        "region_id": 3,
+        "area_cm2": 314.422609
+      },
+      {
+        "region_id": 4,
+        "area_cm2": 68.321969
+      },
+      {
+        "region_id": 5,
+        "area_cm2": 21.088742
+      }
+    ],
+    "total_area_cm2": 620.385458
+  }
+}

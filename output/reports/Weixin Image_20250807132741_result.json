@@ -1,0 +1,28 @@
+{
+  "task": "weld_defect",
+  "source": "D:/000/v2/ship-inspection-system/modules/weld_defect/samples/Weixin Image_20250807132741.jpg",
+  "timestamp": "2026-08-24T18:13:29",
+  "params": {
+    "conf": 0.25,
+    "overrate": 0.2
+  },
+  "result": {
+    "image_size": [
+      4096,
+      3072
+    ],
+    "n_detections": 1,
+    "detections": [
+      {
+        "bbox_xyxy": [
+          1874.6160103797913,
+          1158.5907028675078,
+          2005.5029866218567,
+          1285.9011041641234
+        ],
+        "category": "porosity",
+        "score": 0.8803263902664185
+      }
+    ]
+  }
+}

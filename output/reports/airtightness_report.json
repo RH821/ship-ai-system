@@ -1,0 +1,72 @@
+{
+  "task": "airtightness",
+  "source": "D:/000/v2/ship-inspection-system/modules/airtightness/your_video.mp4",
+  "timestamp": "2026-08-24T18:14:14",
+  "params": {
+    "conf": 0.3,
+    "iou": 0.5,
+    "confirm_frames": 3,
+    "weights": {
+      "w_aggregation": 0.2,
+      "w_persistence": 0.5,
+      "w_consistency": 0.3
+    }
+  },
+  "result": {
+    "total_frames": 228,
+    "leak_frames": 225,
+    "leak_ratio": 0.9868421052631579,
+    "max_score": 0.9448,
+    "final_verdict": true,
+    "leak_points": [
+      [
+        302,
+        518
+      ],
+      [
+        302,
+        507
+      ],
+      [
+        297,
+        525
+      ],
+      [
+        323,
+        477
+      ],
+      [
+        324,
+        478
+      ],
+      [
+        337,
+        460
+      ],
+      [
+        330,
+        474
+      ],
+      [
+        341,
+        465
+      ],
+      [
+        329,
+        474
+      ],
+      [
+        340,
+        453
+      ],
+      [
+        329,
+        464
+      ],
+      [
+        336,
+        451
+      ]
+    ]
+  }
+}
